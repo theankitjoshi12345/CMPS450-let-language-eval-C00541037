@@ -1,0 +1,13 @@
+Let Language Interpreter
+
+Run from this directory with:
+
+go run main.go let_scanner.go let_parser.go let_evaluator.go
+
+When prompted, enter one of these input files:
+
+examples/let-shadowing.let
+examples/if-x-11.let
+examples/if-x-10.let
+
+Expected returned values are -5, 18, and 16, respectively.
